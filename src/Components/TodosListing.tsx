@@ -33,9 +33,13 @@ const TodosListing: React.FC = () => {
     setTodos([...todosAfterRemove]);
   };
 
+
   const handleClose = () => {
     setOpen(false);
   };
+
+
+  
 
   const handleEditItem = (item: TodoItem) => {
     setOpen(true);
